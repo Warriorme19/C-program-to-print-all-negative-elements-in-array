@@ -1,0 +1,16 @@
+//C program to print all negative elements in array
+#include <stdio.h>
+
+int main()
+{
+    int x;
+    int num[5]={-1,-2,0,9,10};
+    for (x=0; x<=4; x++){
+        if(num[x]<0){
+            printf("%d",num[x]);
+        }
+        printf(" ");
+    }
+
+    return 0;
+}
